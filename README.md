@@ -6,7 +6,7 @@
 ---
 
 ### 📖 Sobre o Projeto
-Este é um projeto de uma Pokédex simples, criado como parte de um tutorial do canal do YouTube **Dev em Dobro**. O objetivo principal foi praticar e consolidar conhecimentos em **HTML**, **CSS** e **JavaScript**, com foco especial na manipulação do DOM para criar uma funcionalidade interativa de troca de tema (claro e escuro).
+Este é um projeto de uma Pokédex simples, criado em **2023**, como parte de um tutorial do canal do YouTube **Dev em Dobro**. O objetivo principal foi praticar e consolidar conhecimentos em **HTML**, **CSS** e **JavaScript**, com foco especial na manipulação do DOM para criar uma funcionalidade interativa de troca de tema (claro e escuro).
 
 ---
 
